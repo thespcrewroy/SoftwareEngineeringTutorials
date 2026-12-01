@@ -144,6 +144,8 @@
 * [Project: Farflung](https://farflung.game/)
 * [Project: Originale](https://originle.io/aya/?day=1)
 * [Project: ScreenPlay](https://screenplay.lsg.io/)
+* [Substack Blog: Juliana Rivera](https://julianarivera.substack.com/)
+* [Medium Blog Collection: Melania Pacheco](https://medium.com/@mdp43926/list/emerging-media-case-study-collection-6efb42cc0d96)
 * [Amy Huang](https://readymag.website/u381267271/4803125/)
 * [Andy Truong](https://www.andytruong.dev/)
 * [Anish Gupta](https://theflamebeast.github.io/)
