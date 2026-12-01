@@ -227,6 +227,7 @@
 * [CodingBat](https://codingbat.com/java): code practice exercises for Java and Python
 * [Cracking the Coding Interview](https://www.amazon.com/dp/0984782850): comprehensive guide to technical interview preparation
 * [CSVisTool](https://csvistool.com/): interactive visualizations for CS data structures and algorithms
+* [Designing Data Intensive Applications](https://www.amazon.ca/dp/1098119061): software architecture and system design book
 * [Edx CS50](https://www.edx.org/search?q=CS50&tab=course&page=1): Harvard's free computer science courses
 * [Fireship.io](https://fireship.io/): fast-paced video tutorials on modern web development topics
 * [FreeCodeCamp](https://www.freecodecamp.org/): free web development curriculum with certifications
@@ -247,6 +248,7 @@
 * [Open-Source CS Degree](https://ossu.firebaseapp.com/#/curriculum): open-source CS learning resource repository
 * [Pro Git Book](https://git-scm.com/book/en/v2): free online book covering Git fundamentals, branching, and advanced version control
 * [Refactoring Guru](https://refactoring.guru/): discover and apply refactoring patterns
+* [SDE Interview Prep Roadmap](https://github.com/aasthas2022/SDE-Interview-and-Prep-Roadmap): a collaborative space for collective learning
 * [Sphere Online Judge](https://www.spoj.com/): online judge system with 20,000 competitive prog problems
 * [StackUp](https://app.stackup.dev/): earn rewards by completing coding quests and campaigns
 * [TeachYourselfCS](https://teachyourselfcs.com/#distributed-systems): for self-taught engineer or bootcamp grad pacers
