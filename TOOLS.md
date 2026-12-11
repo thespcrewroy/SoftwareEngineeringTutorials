@@ -267,6 +267,7 @@
     - **[Spring Boot](https://spring.io/projects/spring-boot)**: a Java framework that simplifies building production-ready web apps, APIs, and microservices
 - **Browser Automation**
     - **[Playwright](https://playwright.dev/docs/intro)**: automates multiple browsers for web testing, scraping, and automated workflows
+        - **[Patchright](https://github.com/Kaliiiiiiiiii-Vinyzu/patchright)**: an undetected drop-in fork of Playwright that patches Chromium to avoid anti-bot detection
     - **[Puppeteer](https://pptr.dev/)**: a Node.js library that automates and controls Chrome and Firefox
     - **[Selenium](https://www.selenium.dev/documentation/)**: a browser automation framework for testing and interacting with web pages
 - **JavaScript Runtime**

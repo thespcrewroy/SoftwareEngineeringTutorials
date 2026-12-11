@@ -15,6 +15,7 @@
     - **IdP (Identity Provider)**: a service that stores user identities and authenticates them for other applications
 - **Backend Framework**: a library that provides routing, request handling, and data access for building server-side apps
 - **Browser Automation**: programmatically controlling a web browser to test, scrape, or interact with web pages
+    - **Bot Detection**: techniques sites use to spot and block automated traffic, like fingerprinting and rate limits
 - **HTTP (Hypertext Transfer Protocol)**: the request-response protocol web clients and servers use to exchange data
     - **HTTP Header**: metadata sent with a request or response, such as content type and encoding
     - **HTTP Method**: the action a request asks for on a resource, such as GET, POST, PUT, or DELETE
