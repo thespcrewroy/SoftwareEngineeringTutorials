@@ -266,8 +266,10 @@
     - **[Ruby on Rails](https://guides.rubyonrails.org/)**: a Ruby web framework for server-side apps, APIs, database logic, and routing
     - **[Spring Boot](https://spring.io/projects/spring-boot)**: a Java framework that simplifies building production-ready web apps, APIs, and microservices
 - **Browser Automation**
+    - **[Lightpanda](https://github.com/lightpanda-io/browser)**: a lightweight open-source headless browser built for AI agents and automation
     - **[Playwright](https://playwright.dev/docs/intro)**: automates multiple browsers for web testing, scraping, and automated workflows
         - **[Patchright](https://github.com/Kaliiiiiiiiii-Vinyzu/patchright)**: an undetected drop-in fork of Playwright that patches Chromium to avoid anti-bot detection
+        - **[Playwright MCP](https://github.com/microsoft/playwright-mcp)**: Microsoft's MCP server that lets AI agents drive a browser through Playwright
     - **[Puppeteer](https://pptr.dev/)**: a Node.js library that automates and controls Chrome and Firefox
     - **[Selenium](https://www.selenium.dev/documentation/)**: a browser automation framework for testing and interacting with web pages
 - **JavaScript Runtime**
@@ -298,6 +300,12 @@
     - **[Beautiful Soup](https://www.crummy.com/software/BeautifulSoup/bs4/doc/)**: a Python library for parsing and extracting data from HTML and XML
     - **[Bright Data](https://docs.brightdata.com/)**: web data platform with proxies, scraping APIs, and anti-bot unblocking, free for 5,000 requests a month
         - **[Bright Data MCP](https://github.com/brightdata/brightdata-mcp)**: an MCP server that gives AI agents web search and page scraping through Bright Data
+    - **[Crawl4AI](https://github.com/unclecode/crawl4ai)**: an open-source web crawler that turns pages into clean Markdown for LLMs and AI agents
+    - **[curl_cffi](https://github.com/lexiforest/curl_cffi)**: a Python HTTP client that impersonates real browsers' TLS and HTTP/2 fingerprints
+    - **[Firecrawl](https://docs.firecrawl.dev/)**: scrapes and crawls websites into LLM-ready Markdown, free for 1,000 credits a month
+    - **[PRAW (Python Reddit API Wrapper)](https://praw.readthedocs.io/)**: a Python package for accessing Reddit's API, which needs an approved API app
+        - **[Async PRAW](https://asyncpraw.readthedocs.io/)**: an asynchronous version of PRAW for use with asyncio
+    - **[Scrapling](https://github.com/D4Vinci/Scrapling)**: a Python scraping library with adaptive parsing and a stealth mode for bot-protected sites
     - **[Scrapy](https://docs.scrapy.org/)**: a Python framework for building scalable web scrapers and crawlers
 - **Workflow Automation**
     - **[Zapier](https://zapier.com/)**: connects apps and automates tasks between services without code
