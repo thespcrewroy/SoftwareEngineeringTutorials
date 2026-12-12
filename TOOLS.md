@@ -296,6 +296,8 @@
 - **Web Scraping**
     - **[Apify](https://docs.apify.com/)**: cloud platform for web scraping, browser automation, and data extraction using reusable actors
     - **[Beautiful Soup](https://www.crummy.com/software/BeautifulSoup/bs4/doc/)**: a Python library for parsing and extracting data from HTML and XML
+    - **[Bright Data](https://docs.brightdata.com/)**: web data platform with proxies, scraping APIs, and anti-bot unblocking, free for 5,000 requests a month
+        - **[Bright Data MCP](https://github.com/brightdata/brightdata-mcp)**: an MCP server that gives AI agents web search and page scraping through Bright Data
     - **[Scrapy](https://docs.scrapy.org/)**: a Python framework for building scalable web scrapers and crawlers
 - **Workflow Automation**
     - **[Zapier](https://zapier.com/)**: connects apps and automates tasks between services without code
