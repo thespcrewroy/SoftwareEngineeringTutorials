@@ -16,6 +16,7 @@
 - **Backend Framework**: a library that provides routing, request handling, and data access for building server-side apps
 - **Browser Automation**: programmatically controlling a web browser to test, scrape, or interact with web pages
     - **Bot Detection**: techniques sites use to spot and block automated traffic, like fingerprinting and rate limits
+- **CPaaS (Communications Platform as a Service)**: cloud APIs for adding SMS, voice, email, and chat messaging to apps
 - **HTTP (Hypertext Transfer Protocol)**: the request-response protocol web clients and servers use to exchange data
     - **HTTP Header**: metadata sent with a request or response, such as content type and encoding
     - **HTTP Method**: the action a request asks for on a resource, such as GET, POST, PUT, or DELETE
@@ -85,6 +86,7 @@
 
 ## Database
 - **CRUD (Create, Read, Update, Delete)**: the four fundamental operations used to manage data in databases, REST APIs, and backends
+- **Graph Database**: stores data as nodes and relationships for fast queries over connected data
 - **In-Memory Database**: stores all data directly in RAM instead of traditional disk storage
 - **Non-Relational Database (NoSQL)**: flexible non-table models such as key-value pairs, JSON documents, wide columns, or graphs
 - **Object Storage**: stores unstructured data as objects in flat buckets accessed over HTTP
@@ -128,6 +130,7 @@
     - **GitOps**: managing deployments by treating a Git repository as the source of truth for the desired state
 - **Configuration Management**: keeping servers and systems in a consistent, defined state through automation
 - **Container Orchestration**: automating the deployment, scaling, networking, and management of containerized applications
+- **Incident Management**: coordinating alerts, on-call responders, and postmortems when production systems break
 - **Internal Developer Portal (IDP)**: centralized platform for discovering software services, managing development resources, and enabling developer self-service
 - **Service Mesh**: an infrastructure layer that manages service-to-service traffic, security, and observability
 - **Software Testing**: evaluating software to find defects and confirm it meets requirements
@@ -305,6 +308,7 @@
 - **Wireframe**: a low-fidelity layout sketch showing structure and content placement
 
 ## Version Control
+- **AI Code Review**: an AI tool that reviews pull requests and flags bugs, risky changes, and style issues
 - **Git GUI Client**: a graphical app for running Git operations without the command line
 - **Source Code Hosting**: a service that stores Git repositories online and adds collaboration features like pull requests
 - **VCS (Version Control System)**: software that tracks file changes over time so versions can be compared and restored

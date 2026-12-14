@@ -34,22 +34,34 @@
 - **Agile**
     - **[GitHub Projects](https://docs.github.com/en/issues/planning-and-tracking-with-projects)**: GitHub boards and tables for organizing tasks and tracking progress
     - **[Trello](https://trello.com/)**: visual project management with boards, lists, and cards    
+- **[Any.do](https://www.any.do/)**: to-do list, reminders, and calendar app for personal and team tasks
 - **[Azure DevOps](https://learn.microsoft.com/en-us/azure/devops/)**: Microsoft's suite for version control, project tracking, and collaboration
 - **[BMC Remedy](https://www.bmc.com/)**: enterprise IT service management platform for incident, problem, change, and service request management
+- **[ClickUp](https://help.clickup.com/)**: all-in-one workspace for tasks, docs, goals, chat, and time tracking
 - **[Confluence](https://www.atlassian.com/software/confluence)**: Atlassian's collaborative workspace for documentation, knowledge management, and team wikis
+- **[Dropbox](https://help.dropbox.com/)**: cloud storage for syncing, sharing, and backing up files across devices
 - **Issue Tracking**
     - **[GitHub Issues](https://docs.github.com/en/issues)**: GitHub's built-in tracker for bugs, tasks, feature discussions, and project coordination
     - **[JIRA](https://www.atlassian.com/software/jira)**: Atlassian's project management and issue tracker widely used for agile development
     - **[Linear](https://linear.app/docs)**: a fast project management and issue-tracking tool for software teams
 - **ITSM (IT Service Management)**
     - **[Rezolve AI](https://www.rezolve.ai/)**: AI-powered IT service management platform for automating incident resolution, change management, and risk
+- **[monday.com](https://support.monday.com/)**: work management platform for planning and tracking projects on customizable boards
 - **[Notion](https://www.notion.com/help)**: all-in-one workspace for notes, project management, documentation, and collaboration
+- **[Obsidian](https://help.obsidian.md/)**: Markdown note-taking app that links local notes into a personal knowledge base
 - **Office Suite**
     - **[Google Workspace](https://workspace.google.com/)**: Google's cloud productivity suite with Gmail, Docs, Drive, Meet, and Calendar
+        - **[Gmail](https://workspace.google.com/products/gmail/)**: Google's email service with search, labels, and spam filtering
+        - **[Google Calendar](https://workspace.google.com/products/calendar/)**: shared calendars for scheduling events, checking availability, and sending invites
+        - **[Google Docs](https://workspace.google.com/products/docs/)**: collaborative online word processor
+        - **[Google Drive](https://workspace.google.com/products/drive/)**: cloud storage for storing, syncing, and sharing files
+        - **[Google Sheets](https://workspace.google.com/products/sheets/)**: collaborative online spreadsheet app
+        - **[Google Slides](https://workspace.google.com/products/slides/)**: collaborative online presentation app
     - **[Microsoft Office Suite](https://www.microsoft.com/en-us/microsoft-365)**: productivity apps such as Word, Excel, PowerPoint, and Outlook
 - **[ServiceNow](https://www.servicenow.com/docs/)**: an enterprise cloud ticketing platform for IT service management and workflow automation
 - **Team Communication**
     - **[Slack](https://slack.com/help)**: workplace platform for messaging, file sharing, integrations, and team coordination
+- **[Zoho Projects](https://www.zoho.com/projects/help/)**: project management with tasks, issue tracking, Gantt charts, and timesheets
 
 ## System Design Concepts
 - **UML (Unified Modeling Language)**
@@ -70,6 +82,7 @@
     - **[Figma Community](https://github.com/thespcrewroy/SoftwareEngineeringTutorials/blob/main/UIUXDesign/FigmaCommunity.md)**: social media for Figma designs
     - **[Godly](https://godly.website/)**: website design inspiration
     - **[Landbook](https://land-book.com/)**: web design inspiration gallery
+    - **[Mobbin](https://mobbin.com/)**: library of 600,000+ real app screens and flows for UI design reference
     - **[Web Awards](https://www.webaward.org/)**: best website design awards archive
 - **Logo Design**
     - **[Brandmark.io](https://brandmark.io/)**: creates AI-powered logo designs
@@ -133,6 +146,9 @@
     - **[AWS VPC](https://docs.aws.amazon.com/vpc/)**: isolated virtual networks in AWS for securely hosting and managing cloud resources
 
 ## Version Control
+- **AI Code Review**
+    - **[CodeRabbit](https://docs.coderabbit.ai/)**: AI code reviewer that comments on pull requests with bugs, fixes, and summaries
+    - **[Qodo](https://docs.qodo.ai/)**: AI code review for pull requests and local changes, plus test generation
 - **[Git](https://git-scm.com/doc)**: distributed version control system for tracking code changes and collaborating on project history
 - **Git GUI Client**
     - **[GitHub Desktop](https://docs.github.com/en/desktop)**: free, open-source app for working with Git repositories through a GUI
@@ -152,6 +168,7 @@
     - **[Cursor](https://cursor.com/docs)**: AI-powered code editor
     - **[Devin Desktop (formerly Windsurf)](https://windsurf.com/)**: AI-powered VS Code-based IDE with integrated coding agents for local development
     - **[Gemini Antigravity](https://antigravity.google/)**: AI-powered IDE developed by Google
+        - **[Google Antigravity SDK](https://antigravity.google/docs/sdk/overview/)**: Python SDK for building agents on the same runtime that powers Antigravity
 - **Code Editor**
     - **[Notepad++](https://notepad-plus-plus.org/)**: a lightweight Windows text and source code editor that supports many languages and plugins
     - **[Sublime Text](https://www.sublimetext.com/docs/)**: a fast, lightweight text editor known for speed, simplicity, and multi-cursor editing
@@ -159,6 +176,7 @@
     - **[Zed](https://zed.dev/docs)**: a high-performance, multiplayer code editor designed for fast collaboration
 - **IDE (Integrated Development Environment)**
     - **[Android Studio](https://developer.android.com/studio)**: Google’s official IDE for coding, testing, debugging, and designing Android apps
+        - **[Android CLI](https://developer.android.com/tools/agents)**: command-line tool that gives AI agents Android project, emulator, and Android Studio commands
     - **[BlueJ](https://www.bluej.org/)**: an educational Java IDE that helps beginners learn object-oriented programming
     - **[Eclipse](https://www.eclipse.org/ide/)**: an IDE for developing, debugging, and managing projects in multiple languages
     - **[IntelliJ](https://www.jetbrains.com/help/idea/)**: JetBrains' IDE designed primarily for Java and JVM-based development
@@ -252,7 +270,9 @@
 - **API Testing**
     - **[Postman](https://learning.postman.com/docs/)**: an API platform used to design, test, document, and monitor APIs
 - **Authentication**
+    - **[Auth0](https://auth0.com/docs)**: Okta's identity platform for adding login, MFA, SSO, and RBAC to apps
     - **[Authentik](https://docs.goauthentik.io/)**: a self-hosted, open-source identity provider
+    - **[Clerk](https://clerk.com/docs)**: drop-in authentication and user management with prebuilt sign-in components
 - **BaaS (Backend as a Service)**
     - **[Firebase](https://firebase.google.com/docs)**: Google’s BaaS with authentication, databases, hosting, analytics, and cloud functions
 - **Backend Framework**
@@ -266,12 +286,16 @@
     - **[Ruby on Rails](https://guides.rubyonrails.org/)**: a Ruby web framework for server-side apps, APIs, database logic, and routing
     - **[Spring Boot](https://spring.io/projects/spring-boot)**: a Java framework that simplifies building production-ready web apps, APIs, and microservices
 - **Browser Automation**
+    - **[Browserbase](https://docs.browserbase.com/)**: cloud headless browsers that AI agents and scripts can navigate, click, and scrape
     - **[Lightpanda](https://github.com/lightpanda-io/browser)**: a lightweight open-source headless browser built for AI agents and automation
     - **[Playwright](https://playwright.dev/docs/intro)**: automates multiple browsers for web testing, scraping, and automated workflows
         - **[Patchright](https://github.com/Kaliiiiiiiiii-Vinyzu/patchright)**: an undetected drop-in fork of Playwright that patches Chromium to avoid anti-bot detection
         - **[Playwright MCP](https://github.com/microsoft/playwright-mcp)**: Microsoft's MCP server that lets AI agents drive a browser through Playwright
     - **[Puppeteer](https://pptr.dev/)**: a Node.js library that automates and controls Chrome and Firefox
     - **[Selenium](https://www.selenium.dev/documentation/)**: a browser automation framework for testing and interacting with web pages
+- **CPaaS (Communications Platform as a Service)**
+    - **[Bird (formerly MessageBird)](https://docs.bird.com/)**: APIs for sending email, SMS, and WhatsApp messages with delivery tracking
+    - **[Sinch](https://developers.sinch.com/)**: APIs for SMS, RCS, WhatsApp, voice, verification, and email (Mailgun, Mailjet)
 - **JavaScript Runtime**
     - **[NodeJS](https://nodejs.org/en/docs)**: a JavaScript runtime built on Chrome’s V8 engine for running JavaScript on the server
         - **[V8](https://v8.dev/docs)**: Google's open-source JavaScript and WebAssembly engine used by Chrome and Node.js
@@ -308,15 +332,20 @@
     - **[Scrapling](https://github.com/D4Vinci/Scrapling)**: a Python scraping library with adaptive parsing and a stealth mode for bot-protected sites
     - **[Scrapy](https://docs.scrapy.org/)**: a Python framework for building scalable web scrapers and crawlers
 - **Workflow Automation**
+    - **[Whenever](https://www.whenever.dev/)**: AI writes a workflow once as TypeScript code, then runs it the same way every time
     - **[Zapier](https://zapier.com/)**: connects apps and automates tasks between services without code
 
 ## Database
+- **[Aiven](https://aiven.io/docs)**: managed cloud platform for PostgreSQL, MySQL, Kafka, ClickHouse, and OpenSearch
+- **Graph Database**
+    - **[Neo4j](https://neo4j.com/docs/)**: graph database queried with Cypher, with a free AuraDB cloud tier
 - **In-Memory Database**
     - **[Redis](https://redis.io/docs/)**: commonly used as a cache, database, and message broker for ultra-fast data access
 - **[JDBC (Java Database Connectivity)](https://docs.oracle.com/javase/tutorial/jdbc/)**: a Java API for connecting to and querying relational databases
 - **Non-Relational Database**
     - **[AWS DynamoDB](https://docs.aws.amazon.com/dynamodb/)**: Amazon's fully managed NoSQL database for low-latency applications
     - **[MongoDB](https://www.mongodb.com/docs/)**: a document-oriented database that stores data in flexible JSON-like documents
+        - **[MongoDB Atlas](https://www.mongodb.com/docs/atlas/)**: MongoDB's managed cloud database service with a free cluster tier
 - **Object Storage**
     - **[AWS S3 (Simple Storage Service)](https://docs.aws.amazon.com/s3/)**: scalable cloud object storage service for unstructured data
 - **ORM (Object-Relational Mapping)**
@@ -347,11 +376,13 @@
     - **[ChatGPT Codex](https://openai.com/codex/)**: OpenAI's coding agent for performing development tasks
     - **[Claude Code](https://www.claude.com/product/claude-code)**: Anthropic's coding agent for performing development tasks
         - **[Matt Pocock Skills](https://github.com/mattpocock/skills)**: agent skills for software engineers
+        - **[Superpowers](https://github.com/obra/superpowers)**: agentic skills framework that makes coding agents brainstorm, plan, test, and debug
     - **[Devin Cloud](https://devin.ai/)**: Cognition's cloud-based AI software engineer that plans, writes, tests, and submits code
     - **[Google Gemini Jules](https://jules.google.com/session)**: Google's coding agent for performing app development tasks
 - **No-Code App Builder**
     - **[Base44](https://docs.base44.com/)**: Wix's AI platform for building and deploying full-stack apps from prompts
     - **[Google Gemini Opal](https://opal.google/landing/)**: builds and deploys AI mini apps without coding
+    - **[Google Gemini Putty](https://labs.google/playwithputty)**: Google Labs experiment where teams vibe code tools and websites together (waitlist)
 - **[NVidia NVRHI](https://github.com/NVIDIA-RTX/NVRHI)**: a common interface that maps onto graphics APIs including Direct3D and Vulkan
 
 ## Computer Graphics
@@ -372,6 +403,7 @@
 ## Deployment & Hosting
 - **CDN (Content Delivery Network)**
     - **[CloudFlare](https://developers.cloudflare.com/)**: CDN, domain registrar, and security provider for web infrastructure
+        - **[Cloudflare Workers](https://developers.cloudflare.com/workers/)**: serverless platform that runs code on Cloudflare's edge network, with a free tier
     - **[Cloudinary](https://cloudinary.com/documentation)**: cloud platform for storing, optimizing, transforming, and delivering images and videos
 - **Domain Registrar**
     - **[GoDaddy](https://www.godaddy.com/)**: a domain registrar and web host providing website, email, and online business services
@@ -381,6 +413,7 @@
     - **[DokPloy](https://docs.dokploy.com/)**: open-source, self-hostable PaaS for deploying and managing applications and databases
     - **[Heroku](https://devcenter.heroku.com/)**: cloud platform that simplifies application deployment, hosting, and scaling
     - **[Pythonanywhere](https://help.pythonanywhere.com/)**: cloud platform for developing, hosting, and running Python apps from a browser
+    - **[Railway](https://docs.railway.com/)**: deploys apps, databases, and services from a repo with usage-based pricing
 - **Serverless Deployment**
     - **[AWS Chalice](https://aws.github.io/chalice/)**: a Python serverless framework for deploying apps to AWS Lambda
 - **Static Site Hosting**
@@ -408,6 +441,7 @@
     - **[GitLab CI/CD](https://docs.gitlab.com/ci/)**: CI/CD pipelines built into GitLab
     - **GitOps**
         - **[Argo CD](https://argo-cd.readthedocs.io/)**: a declarative GitOps continuous delivery tool for Kubernetes
+    - **[Harness](https://developer.harness.io/)**: AI software delivery platform for CI/CD pipelines, feature flags, and cloud costs
     - **[Jenkins](https://www.jenkins.io/doc/)**: automates software building, testing, and deployment through customizable pipelines
     - **[TeamCity](https://www.jetbrains.com/help/teamcity/)**: JetBrains' CI/CD server for building, testing, and deploying code
     - **[TravisCI](https://docs.travis-ci.com/)**: automates software testing and deployment directly from source code repositories
@@ -423,6 +457,8 @@
         - **[K9s](https://k9scli.io/)**: a terminal UI for navigating and managing Kubernetes clusters
         - **[Lens](https://lenshq.io/)**: a desktop Kubernetes IDE for viewing and managing clusters
     - **[Redhat Openshift](https://docs.redhat.com/en/documentation/openshift_container_platform/)**: Kubernetes-based platform for building, deploying, and scaling cloud-native apps
+- **Incident Management**
+    - **[incident.io](https://docs.incident.io/)**: incident response, on-call scheduling, and status pages run from Slack or Teams
 - **Internal Developer Portal (IDP)**:
     - **[Port](https://www.port.io/)**: managing software catalogs, service dependencies, deployment risks, and engineering workflows 
 - **[.NET Aspire](https://learn.microsoft.com/en-us/dotnet/aspire/)**: cloud-native framework for building, orchestrating, and managing distributed .NET apps
@@ -433,8 +469,10 @@
         - **[TestFlight](https://developer.apple.com/testflight/)**: Apple's platform for distributing and beta testing iOS, iPadOS, watchOS, and tvOS apps
     - **E2E Testing (End-to-End Testing)**
         - **[Cypress](https://docs.cypress.io/)**: an end-to-end testing framework for web applications with real-time debugging
+    - **[Leapwork](https://www.leapwork.com/)**: paid no-code test automation platform for web, desktop, and enterprise apps
     - **Static Code Analysis**
         - **[SonarQube](https://docs.sonarsource.com/sonarqube-server/)**: code quality and security platform that detects bugs, vulnerabilities, and maintainability issues
+    - **[TestMu AI (formerly LambdaTest)](https://www.testmuai.com/)**: cloud platform for cross-browser, mobile, and AI agent testing
     - **Unit Testing**
         - **[Jest](https://jestjs.io/docs/getting-started)**: a JavaScript testing framework commonly used for React and other frontend or backend code
         - **[JUnit](https://junit.org/)**: a test automation framework for Java
@@ -485,6 +523,7 @@
         - **[Dart](https://dart.dev/guides)**: Google's programming language for building cross-platform apps with Flutter
     - **[Ionic](https://ionicframework.com/docs)**: builds mobile and desktop apps with HTML, CSS, and JavaScript
     - **[React-Native](https://reactnative.dev/docs/getting-started)**: Meta's JavaScript framework for building cross-platform mobile apps
+        - **[Expo](https://docs.expo.dev/)**: React Native framework and EAS cloud service for building, shipping, and updating apps
     - **[Xamarin](https://dotnet.microsoft.com/en-us/apps/xamarin)**: Microsoft's C# and .NET framework for Android and iOS apps (retired, succeeded by .NET MAUI)
 - **Native Development**
     - **[Kotlin](https://kotlinlang.org/docs/home.html)**: a modern statically typed language for concise, safe Android development
@@ -522,6 +561,7 @@
 ## Developer Tools
 - **[Bitly](https://bitly.com/)**: a URL shortening and link management platform for creating and tracking short links
 - **[Chrome Devtools](https://developer.chrome.com/docs/devtools)**: inspect, test, profile, and debug websites and web applications
+    - **[Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp)**: MCP server that lets coding agents control and debug a live Chrome browser
 - **Code Formatter**
     - **[Code Beautify Python Formatter](https://codebeautify.org/python-formatter-beautifier)**: an online Python code formatter and beautifier
 - **[GitHub Apps](https://docs.github.com/en/apps)**: integrations that act on GitHub independently through webhooks and APIs
