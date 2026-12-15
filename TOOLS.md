@@ -329,6 +329,7 @@
     - **[Firecrawl](https://docs.firecrawl.dev/)**: scrapes and crawls websites into LLM-ready Markdown, free for 1,000 credits a month
     - **[PRAW (Python Reddit API Wrapper)](https://praw.readthedocs.io/)**: a Python package for accessing Reddit's API, which needs an approved API app
         - **[Async PRAW](https://asyncpraw.readthedocs.io/)**: an asynchronous version of PRAW for use with asyncio
+    - **[ScrapeAtlas](https://scrapeatlas.com/docs/)**: social data scraping API, CLI, and MCP server with 100 free starter credits
     - **[Scrapling](https://github.com/D4Vinci/Scrapling)**: a Python scraping library with adaptive parsing and a stealth mode for bot-protected sites
     - **[Scrapy](https://docs.scrapy.org/)**: a Python framework for building scalable web scrapers and crawlers
 - **Workflow Automation**
