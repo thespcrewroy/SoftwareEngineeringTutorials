@@ -155,6 +155,7 @@
 * [Binill](https://www.thegr8binil.me/)
 * [Bruno Simon](https://bruno-simon.com/)
 * [Chaz Merritt](https://chazmerritt.com/writings.html)
+* [Craftware](https://craftware.xyz/)
 * [Daniel Moya](https://moyadaniel.com/)
 * [David Sanchez](https://dsanch.com/)
 * [Divesh Gupta](https://diveshgupta.com/resume/)
